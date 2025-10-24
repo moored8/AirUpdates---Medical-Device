@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Air Updates — Medical Device Market Weekly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/air-updates-logo.svg" alt="Air Updates" class="brand-logo" />
+      <div class="brand-meta">
+        <h1>Air Updates</h1>
+        <p class="tag">Weekly medical device market news</p>
+      </div>
+    </div>
+    <div class="issue-meta">
+      <div id="issue-date">Issue: —</div>
+      <button id="print-pdf" class="btn">Export PDF</button>
+    </div>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi">
+      <div class="kpi-label">Coverage</div>
+      <div class="kpi-value">Top news • Stocks • Robotics • M&A • AI in MedTech</div>
+    </div>
+    <div class="kpi kpi-highlight" id="kpi-highlight">Updated weekly via API</div>
+  </section>
+
+  <section class="sponsors" id="sponsors"></section>
+
+  <main class="grid">
+    <section class="card span-2" id="top-news">
+      <h2>Top News</h2>
+      <ol class="story-list" id="top-news-list"></ol>
+    </section>
+
+    <section class="card" id="stock-updates">
+      <h2>Stock Updates</h2>
+      <div class="widget-note">Powered by TradingView</div>
+      <div id="tradingview-widget" class="widget"></div>
+
+      <table class="table" id="stocks-table">
+        <thead>
+          <tr>
+            <th>Ticker</th><th>Company</th><th>Price</th><th>1D</th><th>WTD</th><th>YTD</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card" id="robotics-updates">
+      <h2>Robotics Updates</h2>
+      <ul class="bullet-list" id="robotics-list"></ul>
+    </section>
+
+    <section class="card" id="ma-highlights">
+      <h2>M&A Highlights</h2>
+      <ul class="bullet-list" id="ma-list"></ul>
+    </section>
+
+    <section class="card" id="ai-med-devices">
+      <h2>AI & Medical Devices</h2>
+      <ul class="bullet-list" id="ai-list"></ul>
+    </section>
+
+    <section class="card" id="asc-outpatient">
+      <h2>ASC & Outpatient Highlights</h2>
+      <ul class="bullet-list" id="asc-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="left"><strong>Air Updates</strong> — part of the Air Brand ecosystem.</div>
+    <div class="right" id="disclaimer">For informational purposes only. Not investment advice.</div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
